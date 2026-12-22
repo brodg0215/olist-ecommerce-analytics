@@ -1,0 +1,16 @@
+# Local data and generated exports
+/data/raw/
+/data/processed/
+/outputs/tables/
+*.zip
+# Local credentials and environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+# Jupyter, Python and macOS
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.DS_Store
